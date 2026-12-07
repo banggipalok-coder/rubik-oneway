@@ -1,0 +1,13 @@
+rubik-oneway is an original implementation, written for make.fun's
+rubiks-cube-solver-01 bounty, of Herbert Kociemba's two-phase algorithm for
+the Rubik's Cube (phase 1 into the subgroup <U, D, R2, F2, L2, B2>, then
+phase 2 inside it), with the standard coordinates of that algorithm
+(corner twist, edge flip, slice combination/permutation, and the
+permutations of the U/D corners and edges).
+
+The cubie model, facelet parsing, move generation, coordinate ranking,
+move/pruning table generation and search in main.ts were written from the
+geometry of the cube for this entry. The house baseline in the competition
+kit (make.fun's two-phase 1.0.0, MIT, derived from cubejs 1.3.2 by Petri
+Lehtinen and Ludovic Fernandez, MIT) was studied for comparison and
+benchmarking; no code from it or from cubejs is included here.
